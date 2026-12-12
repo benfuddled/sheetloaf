@@ -1,6 +1,6 @@
 {
 	"name": "sheetloaf",
-	"version": "1.28.0",
+	"version": "1.29.0",
 	"description": "freshmade stylesheets for the whole family.",
 	"main": "./dist/index.js",
 	"bin": {
@@ -38,7 +38,7 @@
 		"@types/node": "^18.19.130",
 		"autoprefixer": "^10.4.22",
 		"bootstrap": "^5.3.8",
-		"postcss": "^8.5.15",
+		"postcss": "^8.5.35",
 		"postcss-custom-properties": "^13.3.10",
 		"tsx": "^4.22.4",
 		"typescript": "^6.0.3"
@@ -49,8 +49,8 @@
 	"dependencies": {
 		"chokidar": "^5.0.0",
 		"commander": "^9.4.0",
-		"glob": "^13.0.6",
+		"glob": "^15.0.3",
 		"picocolors": "^1.1.1",
-		"sass-embedded": "1.105.1"
+		"sass-embedded": "1.109.0"
 	}
 }
